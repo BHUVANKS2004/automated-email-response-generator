@@ -1,0 +1,36 @@
+# ✅ HOW TO RUN — Automated Email Response System
+# ================================================
+
+# STEP 1: Install Python (if not already installed)
+# Download from: https://www.python.org/downloads/
+# ✅ Make sure to check "Add Python to PATH" during installation
+
+# STEP 2: Open this folder in VS Code
+# File → Open Folder → select "email_ai_responder"
+
+# STEP 3: Open Terminal in VS Code (Ctrl + `)
+
+# STEP 4: Install dependencies
+pip install -r requirements.txt
+
+# STEP 5: Set your Anthropic API Key
+# On Windows (PowerShell):
+$env:ANTHROPIC_API_KEY = "your-api-key-here"
+
+# On Mac/Linux:
+# export ANTHROPIC_API_KEY="your-api-key-here"
+
+# Get your free API key from: https://console.anthropic.com
+
+# STEP 6: Run the app
+python app.py
+
+# STEP 7: Open Chrome and go to:
+# http://localhost:5000
+
+# ================================================
+# VS CODE EXTENSIONS TO INSTALL (Optional but helpful):
+# - Python (by Microsoft)
+# - Pylance
+# - REST Client
+# ================================================
